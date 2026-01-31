@@ -1,0 +1,5 @@
+{
+  "name": "Moony OSINT Dashboard",
+  "description": "A high-fidelity cybersecurity dashboard UI with Gemini-powered smart search analysis capabilities.",
+  "requestFramePermissions": []
+}
